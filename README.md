@@ -8,7 +8,7 @@ This project looks into the implication of inequality reduction of tourism activ
 ## Getting Started
 
 <p align="justify">
-This project includes:<em> (1) Readme file containing the analysis (.md), (2) Research paper with graphs and regression tables (.pdf), (3) Data file in Excel format (.xlsx), (4) STATA script file (.do).</em>
+This project includes:<em> (1) Readme file containing the analysis (.md), (2) Research paper with graphs and regression tables (.pdf), (3) Data file in Excel and STATA format (.xlsx, .dta), (4) STATA script file (.do).</em>
 </p>
 
 ## File Structure
