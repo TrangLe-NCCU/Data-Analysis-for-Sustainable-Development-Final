@@ -72,6 +72,8 @@ In order to explore the answer, this project utilized the quantitative model of 
 
 ## Results
 
+<p><em>(The full result can be referred to in the (2) Research Paper)</em></p>
+
 <p align="justify">
 The results only partially support the first hypothesis that regions with higher tourist spending power would have lower Gini coefficient, due to the model of foreign tourist spending returned volatile results of insignificant strength. Nevertheless, the returned values of domestic tourist spending power provided moderately strong evidence that their spending could contribute to the decrease of income inequality in the province. Furthermore, the Kuznets curve hypothesis was also established with strong evidence that with strong enough spending power, the income inequality would decrease as the spending became increased. This thus simultaneously supported the second hypothesis that higher domestic tourist spending would associate with lower Gini coefficient values than foreign tourist spending. 
 <p align="justify">
